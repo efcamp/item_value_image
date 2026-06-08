@@ -1,0 +1,27 @@
+{
+	"manifest_version": 2.0,
+	"id": "item_value_image",
+	"type": "widget",
+	"name": "Item Value Image",
+	"namespace": "ItemValueImage",
+	"version": "1.0",
+	"author": "Zabbix",
+	"description": "Displays an image based on an item's value thresholds.",
+	"url": "",
+	"widget": {
+		"size": {
+			"width": 12,
+			"height": 5
+		},
+		"js_class": "CWidget",
+		"out": []
+	},
+	"actions": {
+		"widget.item_value_image.view": {
+			"class": "WidgetView"
+		}
+	},
+	"assets": {
+		"css": ["widget.css"]
+	}
+}
